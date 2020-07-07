@@ -2,4 +2,4 @@ Manual de usario para el uso de la aplicacion ServerFTP y ClientFTP.
 
 
 
-![tghfh](https://github.com/JoseQuiros/Proyecto-Redes-Final/issues/13#issue-651905267)
+![](https://user-images.githubusercontent.com/37676738/86677391-c8aead80-bfb8-11ea-9446-707a5ad14955.png)
