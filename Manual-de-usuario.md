@@ -16,8 +16,6 @@ Se procede a llenarlos con el nombre y contraseña que el usuario prefiera y lue
 
 ![](https://user-images.githubusercontent.com/37676738/86682045-6ad09480-bfbd-11ea-93c2-038541b02a77.png)
 
-
-
 Se completa el registro.
 
 ![](https://user-images.githubusercontent.com/37676738/86682055-6dcb8500-bfbd-11ea-853e-6cc3e0da67e7.png)
@@ -38,5 +36,9 @@ Luego se da click al boton ingresar.
 Aparecera una ventana que tiene un recuadro que muestra los archivos en nuestra carpeta personal y varias opciones mas.
 
 ![](https://user-images.githubusercontent.com/37676738/86682071-715f0c00-bfbd-11ea-8448-eb7027f69c96.png)
+
+El boton enviar es la opcion que le permite al cliente enviar al server el archivo que el usuario haya seleccionado que se guardan en la carpeta personal.
+
+![](https://user-images.githubusercontent.com/37676738/86682112-78861a00-bfbd-11ea-9f45-6ecd88d3685c.png)
 
 
