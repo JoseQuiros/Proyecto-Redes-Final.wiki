@@ -16,11 +16,6 @@ Se procede a llenarlos con el nombre y contraseña que el usuario prefiera y lue
 
 ![](https://user-images.githubusercontent.com/37676738/86682045-6ad09480-bfbd-11ea-93c2-038541b02a77.png)
 
-El boton eliminar permite borrar archivos de la carpeta personal.
-
-![](https://user-images.githubusercontent.com/37676738/86691255-e46c8080-bfc5-11ea-9aca-2ea5073cb3c7.png)
-
-
 Se completa el registro.
 
 ![](https://user-images.githubusercontent.com/37676738/86682055-6dcb8500-bfbd-11ea-853e-6cc3e0da67e7.png)
@@ -53,3 +48,7 @@ se selecciona el archivo que se quiere enviar y listo.
 El archivo en la carpeta personal.
 
 ![](https://user-images.githubusercontent.com/37676738/86690286-07e2fb80-bfc5-11ea-816a-83ffc13220e1.png)
+
+El boton eliminar permite borrar archivos de la carpeta personal.
+
+![](https://user-images.githubusercontent.com/37676738/86691255-e46c8080-bfc5-11ea-9aca-2ea5073cb3c7.png)
