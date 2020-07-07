@@ -20,9 +20,13 @@ Se completa el registro.
 
 ![](https://user-images.githubusercontent.com/37676738/86682055-6dcb8500-bfbd-11ea-853e-6cc3e0da67e7.png)
 
-Ahora que se tiene nombre y contraseña se puede iniciar el cliente pero antes es necesario introducir la direccion ip del servidor.
+Ahora que se tiene nombre y contraseña se puede iniciar el cliente pero antes es necesario introducir la direccion ip del servidor para poder conectarnos al mismo.
 
 ![](https://user-images.githubusercontent.com/37676738/86682061-6efcb200-bfbd-11ea-9cec-72b0dd81d683.png)
+
+L ventana principal del servidor muestra la direccion ip donde indica la siguiente imagen.
+
+![](https://user-images.githubusercontent.com/37676738/86684640-f9461580-bfbf-11ea-97aa-26cfe3013251.png)
 
 
 
