@@ -54,3 +54,7 @@ El boton eliminar permite borrar archivos de la carpeta personal.
 ![](https://user-images.githubusercontent.com/37676738/86691255-e46c8080-bfc5-11ea-9aca-2ea5073cb3c7.png)
 
 ![](https://user-images.githubusercontent.com/37676738/86682071-715f0c00-bfbd-11ea-8448-eb7027f69c96.png)
+
+El boton descargar permite recuperar archivos de la carpeta personal del servidor.
+
+![](https://user-images.githubusercontent.com/37676738/86682091-74f29300-bfbd-11ea-90e3-18388c17f085.png)
