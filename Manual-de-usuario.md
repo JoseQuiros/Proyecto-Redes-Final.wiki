@@ -31,7 +31,12 @@ La ventana principal del servidor muestra la direccion ip donde indica la siguie
 ![](https://user-images.githubusercontent.com/37676738/86684640-f9461580-bfbf-11ea-97aa-26cfe3013251.png)
 
 Una vez conectados al servidor aparecera una ventana a la que tendremos que ingresar nuestros datos de nombre y contraseña.
+Luego se da click al boton ingresar.
 
 ![](https://user-images.githubusercontent.com/37676738/86682068-702ddf00-bfbd-11ea-85b4-e0378114d875.png)
+
+Aparecera una ventana que tiene un recuadro que muestra los archivos en nuestra carpeta personal y varias opciones mas.
+
+![](https://user-images.githubusercontent.com/37676738/86682071-715f0c00-bfbd-11ea-8448-eb7027f69c96.png)
 
 
