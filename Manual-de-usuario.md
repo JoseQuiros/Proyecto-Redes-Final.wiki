@@ -1,5 +1,5 @@
-Manual de usario para el manjeo de la aplicacion ServerFTP y ClientFTP.
+Manual de usario para el uso de la aplicacion ServerFTP y ClientFTP.
 
 
 
-![](https://github.com/JoseQuiros/Proyecto-Redes-Final/issues/13#issue-651905267)
+![tghfh](https://github.com/JoseQuiros/Proyecto-Redes-Final/issues/13#issue-651905267)
