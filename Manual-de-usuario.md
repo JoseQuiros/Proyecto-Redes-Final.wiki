@@ -16,6 +16,8 @@ Se procede a llenarlos con el nombre y contraseña que el usuario prefiera y lue
 
 ![](https://user-images.githubusercontent.com/37676738/86682045-6ad09480-bfbd-11ea-93c2-038541b02a77.png)
 
+
+
 Se completa el registro.
 
 ![](https://user-images.githubusercontent.com/37676738/86682055-6dcb8500-bfbd-11ea-853e-6cc3e0da67e7.png)
@@ -24,10 +26,12 @@ Ahora que se tiene nombre y contraseña se puede iniciar el cliente pero antes e
 
 ![](https://user-images.githubusercontent.com/37676738/86682061-6efcb200-bfbd-11ea-9cec-72b0dd81d683.png)
 
-L ventana principal del servidor muestra la direccion ip donde indica la siguiente imagen.
+La ventana principal del servidor muestra la direccion ip donde indica la siguiente imagen.
 
 ![](https://user-images.githubusercontent.com/37676738/86684640-f9461580-bfbf-11ea-97aa-26cfe3013251.png)
 
+Una vez conectados al servidor aparecera una ventana a la que tendremos que ingresar nuestros datos de nombre y contraseña.
 
+![](https://user-images.githubusercontent.com/37676738/86682068-702ddf00-bfbd-11ea-85b4-e0378114d875.png)
 
 
