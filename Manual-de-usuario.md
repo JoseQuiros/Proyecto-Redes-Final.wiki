@@ -62,3 +62,9 @@ El boton descargar permite recuperar archivos de la carpeta personal del servido
 Despues se elige donde se quiere guardar el archivo.
 
 ![](https://user-images.githubusercontent.com/37676738/86682081-72903900-bfbd-11ea-9ac2-624b98155c92.png)
+
+El boton sincronizar tiene la funcion de seleccionar una carpeta en el equipo del usuario y trnsfiere los archivos que esten en esa carpeta y tambien se mantiene a la espera de nuevos archivos para ser transferidos a la carpeta personal en el servidor.
+
+![](https://user-images.githubusercontent.com/37676738/86682119-7a4fdd80-bfbd-11ea-810a-6666fcbccb7a.png)
+
+![](https://user-images.githubusercontent.com/37676738/86682081-72903900-bfbd-11ea-9ac2-624b98155c92.png)
