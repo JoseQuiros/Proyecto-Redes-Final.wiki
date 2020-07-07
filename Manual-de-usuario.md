@@ -16,8 +16,6 @@ Se procede a llenarlos con el nombre y contraseña que el usuario prefiera y lue
 
 ![](https://user-images.githubusercontent.com/37676738/86682045-6ad09480-bfbd-11ea-93c2-038541b02a77.png)
 
-![](https://user-images.githubusercontent.com/37676738/86682102-7623c000-bfbd-11ea-96e9-bd307a3e1d95.png)
-
 Se completa el registro.
 
 ![](https://user-images.githubusercontent.com/37676738/86682055-6dcb8500-bfbd-11ea-853e-6cc3e0da67e7.png)
@@ -70,3 +68,5 @@ El boton sincronizar tiene la funcion de seleccionar una carpeta en el equipo de
 ![](https://user-images.githubusercontent.com/37676738/86682119-7a4fdd80-bfbd-11ea-810a-6666fcbccb7a.png)
 
 ![](https://user-images.githubusercontent.com/37676738/86682081-72903900-bfbd-11ea-9ac2-624b98155c92.png)
+
+![](https://user-images.githubusercontent.com/37676738/86682102-7623c000-bfbd-11ea-96e9-bd307a3e1d95.png)
