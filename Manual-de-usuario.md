@@ -41,4 +41,6 @@ El boton enviar es la opcion que le permite al cliente enviar al server el archi
 
 ![](https://user-images.githubusercontent.com/37676738/86682112-78861a00-bfbd-11ea-9f45-6ecd88d3685c.png)
 
+se selecciona el archivo que se quiere enviar y listo.
 
+![](https://user-images.githubusercontent.com/37676738/86690282-074a6500-bfc5-11ea-8a76-8317146b2aa9.png)
