@@ -4,6 +4,18 @@ El primer paso que se debe realizar es iniciar primero el servidor y al iniciarl
 
 ![](https://user-images.githubusercontent.com/37676738/86677391-c8aead80-bfb8-11ea-9446-707a5ad14955.png)
 
-Es necesario realizar un registro de usuario por lo tanto, se da clicl en menu y luego en registrarse.
+Es necesario realizar un registro de usuario por lo tanto, se da click en menu y luego en registrarse.
 
 ![](https://user-images.githubusercontent.com/37676738/86682016-6310f000-bfbd-11ea-853c-5f746f9454ed.png)
+
+Aparecera una ventana que tiene espacios para nombre y contraseña.
+
+![](https://user-images.githubusercontent.com/37676738/86682031-673d0d80-bfbd-11ea-9538-af534d6470d6.png)
+
+Se procede a llenarlos con el nombre y contraseña que el usuario prefiera y luego se da click al boton registrarse.
+
+![](https://user-images.githubusercontent.com/37676738/86682045-6ad09480-bfbd-11ea-93c2-038541b02a77.png)
+
+
+
+
