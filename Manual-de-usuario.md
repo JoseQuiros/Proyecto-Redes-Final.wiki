@@ -7,7 +7,7 @@ El boton eliminar permite borrar archivos de la carpeta personal.
 
 ![](https://user-images.githubusercontent.com/37676738/86682071-715f0c00-bfbd-11ea-8448-eb7027f69c96.png)
 
-El boton sincronizar tiene la funcion de seleccionar una carpeta en el equipo del usuario y trnsfiere los archivos que esten en esa carpeta y tambien se mantiene a la espera de nuevos archivos para ser transferidos a la carpeta personal en el servidor.
+El boton sincronizar tiene la funcion de seleccionar una carpeta en el equipo del usuario y transfiere los archivos que esten en esa carpeta y tambien se mantiene a la espera de nuevos archivos para ser transferidos a la carpeta personal en el servidor.
 
 ![](https://user-images.githubusercontent.com/37676738/86682119-7a4fdd80-bfbd-11ea-810a-6666fcbccb7a.png)
 
