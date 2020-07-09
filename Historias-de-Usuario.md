@@ -12,3 +12,4 @@
 * Como administrador deseo que el tipo de encriptación sea SHA1.
 * Como administrador deseo que los usuarios e registren a una base de datos.
 
+
